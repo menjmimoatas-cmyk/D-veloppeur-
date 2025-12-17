@@ -81,19 +81,19 @@ export const Hero: React.FC = () => {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
             </span>
-            متاح للعمل الحر (Freelance)
+            Available for Freelance
           </div>
           
           {/* Main Heading */}
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold leading-tight tracking-tight">
-            أحول الأفكار إلى <br />
+            I turn ideas into <br />
             <span className="text-gradient">
-              واقع رقمي مذهل
+              stunning digital reality
             </span>
           </h1>
           
           <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed">
-            أنا مطور برمجيات شامل (Full Stack) متخصص في بناء تطبيقات ويب حديثة، سريعة، وتفاعلية. أجمع بين جمال التصميم وقوة الأداء.
+            I am a Full Stack developer specializing in building modern, fast, and interactive web applications. I combine the beauty of design with the power of performance.
           </p>
 
           {/* CTAs */}
@@ -103,7 +103,7 @@ export const Hero: React.FC = () => {
               className="group relative px-8 py-4 bg-gradient-to-r from-primary to-accent rounded-xl font-bold text-white shadow-lg shadow-primary/25 hover:shadow-primary/40 hover:scale-105 transition-all duration-300 overflow-hidden"
             >
               <span className="relative z-10 flex items-center gap-2">
-                تصفح أعمالي
+                Browse my work
                 <ArrowRight className="group-hover:-translate-x-1 transition-transform" />
               </span>
               <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
@@ -113,14 +113,14 @@ export const Hero: React.FC = () => {
               href="mailto:menjmimoatas@gmail.com"
               className="px-8 py-4 rounded-xl font-bold text-white glass hover:bg-white/5 transition-all duration-300 border border-white/10 hover:border-white/20 flex items-center justify-center"
             >
-              تواصل معي
+              Contact me
             </a>
           </div>
         </div>
 
         {/* Scrolling Skills Section */}
         <div className="pt-20 w-full">
-          <p className="text-sm font-bold text-gray-500 uppercase tracking-widest mb-8">التقنيات التي أستخدمها</p>
+          <p className="text-sm font-bold text-gray-500 uppercase tracking-widest mb-8">Technologies I use</p>
           
           {/* 
             Container for the marquee.

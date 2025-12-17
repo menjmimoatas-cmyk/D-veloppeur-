@@ -13,10 +13,10 @@ export const BlogList: React.FC<BlogListProps> = ({ posts, onReadPost }) => {
       <div className="text-center mb-16 relative">
         <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 bg-primary/20 blur-[80px] rounded-full -z-10"></div>
         <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
-          أحدث <span className="text-gradient">المقالات</span>
+          Latest <span className="text-gradient">Articles</span>
         </h2>
         <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-          أفكار عميقة، شروحات تقنية، وتجارب شخصية في عالم البرمجة.
+          Deep thoughts, technical tutorials, and personal experiences in the world of programming.
         </p>
       </div>
 
@@ -52,7 +52,7 @@ export const BlogList: React.FC<BlogListProps> = ({ posts, onReadPost }) => {
                 <span className="w-1 h-1 bg-gray-600 rounded-full"></span>
                 <span className="flex items-center gap-1">
                   <Clock size={12} className="text-purple-400" />
-                  5 د قراءة
+                  5 min read
                 </span>
               </div>
               
@@ -72,7 +72,7 @@ export const BlogList: React.FC<BlogListProps> = ({ posts, onReadPost }) => {
                   onClick={() => onReadPost(post)}
                   className="text-white text-sm font-bold flex items-center gap-2 group/btn hover:text-primary transition-colors"
                 >
-                  اقرأ المقال
+                  Read Article
                   <ArrowLeft size={16} className="group-hover/btn:-translate-x-1 transition-transform" />
                 </button>
               </div>
@@ -97,7 +97,7 @@ export const BlogPostDetail: React.FC<BlogPostDetailProps> = ({ post, onBack }) 
         className="mb-8 flex items-center gap-2 text-gray-400 hover:text-white hover:bg-white/5 px-4 py-2 rounded-full transition-all w-fit"
       >
         <ArrowLeft size={18} />
-        <span>العودة للمقالات</span>
+        <span>Back to Articles</span>
       </button>
 
       <article className="glass-card rounded-[2rem] p-8 md:p-12 shadow-2xl overflow-hidden relative">
@@ -124,7 +124,7 @@ export const BlogPostDetail: React.FC<BlogPostDetailProps> = ({ post, onBack }) 
             <span className="text-gray-600">|</span>
             <span className="flex items-center gap-2">
               <span className="w-6 h-6 rounded-full bg-gradient-to-br from-primary to-purple-600 flex items-center justify-center text-[10px] text-white font-bold">A</span>
-              المبرمج المحترف
+              The Professional Programmer
             </span>
           </div>
         </header>

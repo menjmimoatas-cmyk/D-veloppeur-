@@ -32,25 +32,25 @@ export const Layout: React.FC<LayoutProps> = ({ children, currentPage, onNavigat
               active={currentPage === PageView.HOME} 
               onClick={() => onNavigate(PageView.HOME)}
               icon={<User size={16} />}
-              label="الرئيسية"
+              label="Home"
             />
             <NavButton 
               active={currentPage === PageView.PROJECTS} 
               onClick={() => onNavigate(PageView.PROJECTS)}
               icon={<Briefcase size={16} />}
-              label="المشاريع"
+              label="Projects"
             />
             <NavButton 
               active={currentPage === PageView.BLOG || currentPage === PageView.POST_DETAILS} 
               onClick={() => onNavigate(PageView.BLOG)}
               icon={<BookOpen size={16} />}
-              label="المدونة"
+              label="Blog"
             />
             <NavButton 
               active={currentPage === PageView.ADMIN} 
               onClick={() => onNavigate(PageView.ADMIN)}
               icon={<PenTool size={16} />}
-              label="AI المحرر"
+              label="AI Editor"
             />
           </div>
 
@@ -82,7 +82,7 @@ export const Layout: React.FC<LayoutProps> = ({ children, currentPage, onNavigat
              <span>{APP_NAME}</span>
           </div>
           <p className="text-gray-500 mb-6 max-w-md mx-auto">
-            موقع شخصي ومدونة تقنية تهدف لمشاركة المعرفة والخبرات في مجال تطوير الويب والذكاء الاصطناعي.
+            A personal website and technical blog aimed at sharing knowledge and experience in the field of web development and artificial intelligence.
           </p>
         </div>
       </footer>

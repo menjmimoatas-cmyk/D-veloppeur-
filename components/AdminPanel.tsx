@@ -27,7 +27,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({ onAddPost }) => {
       // Auto set title from topic for convenience
       setTitle(topic);
     } catch (err) {
-      setError('فشل في توليد المحتوى. يرجى التحقق من مفتاح API والمحاولة مرة أخرى.');
+      setError('Failed to generate content. Please check your API key and try again.');
     } finally {
       setIsLoading(false);
     }
@@ -51,7 +51,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({ onAddPost }) => {
     setTopic('');
     setTitle('');
     setGeneratedContent('');
-    alert('تم نشر المقال بنجاح!');
+    alert('Post published successfully!');
   };
 
   return (
@@ -62,20 +62,20 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({ onAddPost }) => {
             <Sparkles size={24} />
           </div>
           <div>
-            <h2 className="text-2xl font-bold">المحرر الذكي (AI)</h2>
-            <p className="text-gray-400 text-sm">استخدم Gemini لتوليد مقالات تقنية احترافية في ثوانٍ</p>
+            <h2 className="text-2xl font-bold">AI Editor</h2>
+            <p className="text-gray-400 text-sm">Use Gemini to generate professional tech articles in seconds</p>
           </div>
         </div>
 
         <div className="space-y-6">
           <div>
-            <label className="block text-sm font-medium text-gray-300 mb-2">عنوان أو موضوع المقال</label>
+            <label className="block text-sm font-medium text-gray-300 mb-2">Article Title or Topic</label>
             <div className="flex gap-4">
               <input 
                 type="text" 
                 value={topic}
                 onChange={(e) => setTopic(e.target.value)}
-                placeholder="مثال: شرح React Hooks للمبتدئين"
+                placeholder="e.g., Explain React Hooks for beginners"
                 className="flex-grow bg-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
               />
               <button 
@@ -84,7 +84,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({ onAddPost }) => {
                 className="bg-gradient-to-r from-purple-600 to-primary px-6 py-3 rounded-lg font-bold text-white shadow-lg shadow-purple-900/20 hover:shadow-purple-900/40 transition-all disabled:opacity-50 disabled:cursor-not-allowed flex items-center gap-2 whitespace-nowrap"
               >
                 {isLoading ? <Loader2 className="animate-spin" /> : <Sparkles size={18} />}
-                توليد المحتوى
+                Generate Content
               </button>
             </div>
           </div>
@@ -98,7 +98,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({ onAddPost }) => {
           {generatedContent && (
             <div className="space-y-4 animate-fade-in">
                <div>
-                <label className="block text-sm font-medium text-gray-300 mb-2">عنوان المقال النهائي</label>
+                <label className="block text-sm font-medium text-gray-300 mb-2">Final Article Title</label>
                 <input 
                   type="text" 
                   value={title}
@@ -108,7 +108,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({ onAddPost }) => {
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-2">المحتوى المولد (Markdown)</label>
+                <label className="block text-sm font-medium text-gray-300 mb-2">Generated Content (Markdown)</label>
                 <textarea 
                   value={generatedContent}
                   onChange={(e) => setGeneratedContent(e.target.value)}
@@ -122,7 +122,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({ onAddPost }) => {
                   className="bg-secondary text-darker font-bold px-8 py-3 rounded-lg hover:bg-emerald-400 transition-colors flex items-center gap-2 shadow-lg shadow-secondary/20"
                 >
                   <Save size={18} />
-                  نشر المقال في المدونة
+                  Publish to Blog
                 </button>
               </div>
             </div>

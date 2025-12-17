@@ -12,10 +12,10 @@ export const ProjectsList: React.FC<ProjectsProps> = ({ projects }) => {
       <div className="text-center mb-16 relative">
         <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 bg-secondary/20 blur-[80px] rounded-full -z-10"></div>
         <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
-          أبرز <span className="text-gradient">المشاريع</span>
+          Featured <span className="text-gradient">Projects</span>
         </h2>
         <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-          مجموعة مختارة من التطبيقات والمواقع التي قمت بتطويرها مؤخراً.
+          A selection of applications and websites that I have recently developed.
         </p>
       </div>
 

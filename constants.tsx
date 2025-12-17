@@ -1,28 +1,20 @@
 import { Skill, BlogPost, Project } from './types';
-import { 
-  Code2, 
-  Server, 
-  Layout, 
-  Database, 
-  Cpu, 
-  Globe 
-} from 'lucide-react';
 
 export const SKILLS: Skill[] = [
-  { name: 'React', level: 95, icon: 'atom', color: 'text-blue-400' },
-  { name: 'TypeScript', level: 90, icon: 'code', color: 'text-blue-600' },
-  { name: 'Node.js', level: 85, icon: 'server', color: 'text-green-500' },
-  { name: 'JavaScript', level: 98, icon: 'file-json', color: 'text-yellow-400' },
-  { name: 'CSS / Tailwind', level: 92, icon: 'palette', color: 'text-cyan-400' },
-  { name: 'HTML', level: 100, icon: 'layout', color: 'text-orange-500' },
-  { name: 'APIs & REST', level: 90, icon: 'globe', color: 'text-purple-400' },
+  { name: 'React', level: 95, color: 'text-blue-400' },
+  { name: 'TypeScript', level: 90, color: 'text-blue-600' },
+  { name: 'Node.js', level: 85, color: 'text-green-500' },
+  { name: 'JavaScript', level: 98, color: 'text-yellow-400' },
+  { name: 'CSS / Tailwind', level: 92, color: 'text-cyan-400' },
+  { name: 'HTML', level: 100, color: 'text-orange-500' },
+  { name: 'APIs & REST', level: 90, color: 'text-purple-400' },
 ];
 
 export const INITIAL_PROJECTS: Project[] = [
   {
     id: 'tadber-quran',
-    title: 'تطبيق "تدبر القرآن"',
-    description: 'مشروع متميز يهدف إلى تيسير تدبر آيات القرآن الكريم، وتوفير أدوات تقنية حديثة للمستخدمين لقراءة وتدوين خواطرهم حول الآيات، مع واجهة مستخدم بديهية وعصرية.',
+    title: '"Tadabbur Al-Quran" Application',
+    description: 'A unique project aimed at facilitating the contemplation of Quranic verses and providing modern technical tools for users to read and record their thoughts on the verses, with an intuitive and modern user interface.',
     imageUrl: 'https://placehold.co/800x600/2dd4bf/ffffff?text=Tadber+Quran',
     tags: ['React', 'Node.js', 'MongoDB', 'Islamic Tech'],
     demoUrl: '#',
@@ -30,8 +22,8 @@ export const INITIAL_PROJECTS: Project[] = [
   },
   {
     id: '4k-wallpaper',
-    title: 'تطبيق خلفيات 4K',
-    description: 'تطبيق رائع لاستعراض وتحميل خلفيات عالية الدقة (4K). يتميز بتصميم عصري (Glassmorphism)، إمكانية البحث عن الصور، وتصنيفات متعددة لتناسب جميع الأذواق.',
+    title: '4K Wallpapers App',
+    description: 'A wonderful application for browsing and downloading high-resolution (4K) wallpapers. It features a modern design (Glassmorphism), the ability to search for images, and multiple categories to suit all tastes.',
     imageUrl: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80',
     tags: ['React', 'Unsplash API', 'CSS Grid', 'Download'],
     demoUrl: '#',
@@ -39,8 +31,8 @@ export const INITIAL_PROJECTS: Project[] = [
   },
   {
     id: '2',
-    title: 'تطبيق "مهامي" لإدارة المشاريع',
-    description: 'تطبيق إنتاجية تعاوني يسمح للفرق بتنظيم المهام، وتتبع الوقت، ومشاركة الملفات في الوقت الفعلي باستخدام تقنيات WebSockets.',
+    title: '"My Tasks" Project Management App',
+    description: 'A collaborative productivity application that allows teams to organize tasks, track time, and share files in real-time using WebSocket technologies.',
     imageUrl: 'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=800&q=80',
     tags: ['TypeScript', 'Firebase', 'Tailwind', 'Real-time'],
     demoUrl: '#',
@@ -48,8 +40,8 @@ export const INITIAL_PROJECTS: Project[] = [
   },
   {
     id: '3',
-    title: 'لوحة تحكم "داتا فيز" الذكية',
-    description: 'لوحة تحكم تفاعلية لتحليل البيانات الضخمة وعرضها بأسلوب بصري جذاب. تستخدم الذكاء الاصطناعي للتنبؤ بالاتجاهات المستقبلية للمبيعات.',
+    title: '"DataViz" Smart Dashboard',
+    description: 'An interactive dashboard for analyzing and visualizing big data in an attractive visual style. It uses artificial intelligence to predict future sales trends.',
     imageUrl: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80',
     tags: ['Next.js', 'Chart.js', 'Python API', 'AI'],
     demoUrl: '#',
@@ -60,17 +52,17 @@ export const INITIAL_PROJECTS: Project[] = [
 export const INITIAL_POSTS: BlogPost[] = [
   {
     id: '1',
-    title: 'لماذا يجب عليك تعلم TypeScript في 2024',
-    excerpt: 'تعتبر TypeScript من أهم الأدوات التي يجب على كل مطور ويب معرفتها لتحسين جودة الكود وتجنب الأخطاء.',
+    title: 'Why you should learn TypeScript in 2024',
+    excerpt: 'TypeScript is one of the most important tools every web developer should know to improve code quality and prevent errors.',
     content: `
-      تعتبر TypeScript واحدة من أكثر اللغات نمواً في عالم تطوير الويب. إنها تضيف ميزات الكتابة القوية (Static Typing) إلى JavaScript، مما يجعل الكود أكثر قابلية للقراءة والصيانة.
+      TypeScript is one of the fastest-growing languages in the world of web development. It adds strong typing features (Static Typing) to JavaScript, making the code more readable and maintainable.
       
-      ### الفوائد الرئيسية:
-      1. **اكتشاف الأخطاء مبكراً**: تساعدك TS على اكتشاف الأخطاء أثناء كتابة الكود بدلاً من وقت التشغيل.
-      2. **دعم المحررات الذكي**: توفر ميزات مثل الإكمال التلقائي والتوثيق المباشر.
-      3. **سهولة التعامل مع المشاريع الكبيرة**: عندما يكبر حجم المشروع، تصبح TS منقذاً حقيقياً لتنظيم البيانات والواجهات.
+      ### Key benefits:
+      1. **Early error detection**: TS helps you find errors while writing code, not at runtime.
+      2. **Smart editor support**: Provides features like autocomplete and live documentation.
+      3. **Ease of handling large projects**: As the project size grows, TS becomes a real savior for organizing data and interfaces.
 
-      إذا كنت مطور React، فإن استخدام TypeScript سيجعل مكوناتك (Components) أكثر وضوحاً وأماناً.
+      If you are a React developer, using TypeScript will make your Components clearer and more secure.
     `,
     date: '2024-05-15',
     tags: ['TypeScript', 'JavaScript', 'Web Dev'],
@@ -78,16 +70,16 @@ export const INITIAL_POSTS: BlogPost[] = [
   },
   {
     id: '2',
-    title: 'أسرار الأداء العالي في React',
-    excerpt: 'كيف تقوم بتحسين أداء تطبيقات React الخاصة بك باستخدام الممارسات الصحيحة و Hooks.',
+    title: 'Secrets of High Performance in React',
+    excerpt: 'How to improve the performance of your React applications using best practices and Hooks.',
     content: `
-      أداء التطبيق هو عامل حاسم لتجربة المستخدم. في React، هناك عدة طرق لتحسين الأداء:
+      Application performance is a critical factor for user experience. In React, there are several ways to improve performance:
       
-      - استخدام **React.memo** لتجنب إعادة التصيير (Re-rendering) غير الضروري.
-      - استخدام **useCallback** و **useMemo** للحفاظ على ثبات الدوال والقيم المحسوبة.
-      - تحميل المكونات بشكل كسول (Lazy Loading) باستخدام **React.lazy**.
+      - Using **React.memo** to avoid unnecessary re-renders.
+      - Using **useCallback** and **useMemo** to maintain the stability of functions and computed values.
+      - Lazy loading components with **React.lazy**.
       
-      تذكر دائماً أن التحسين الزائد (Premature Optimization) قد يكون مضراً، لذا قم بالقياس أولاً ثم حسن الأداء.
+      Always remember that premature optimization can be harmful, so measure first, then improve performance.
     `,
     date: '2024-06-02',
     tags: ['React', 'Performance', 'Hooks'],
@@ -95,17 +87,17 @@ export const INITIAL_POSTS: BlogPost[] = [
   },
   {
     id: '3',
-    title: 'مقدمة في Node.js وبناء واجهات برمجة التطبيقات (APIs)',
-    excerpt: 'دليل سريع للبدء في عالم الخلفية (Backend) باستخدام JavaScript وبيئة تشغيل Node.js.',
+    title: 'Introduction to Node.js and Building APIs',
+    excerpt: 'A quick guide to getting started in the backend world using JavaScript and the Node.js runtime environment.',
     content: `
-      يتيح لك Node.js استخدام JavaScript خارج المتصفح، مما يعني أنه يمكنك بناء الخادم (Server) بنفس اللغة التي تستخدمها في الواجهة الأمامية.
+      Node.js allows you to use JavaScript outside of the browser, meaning you can build the server with the same language you use on the front end.
       
-      لبناء API سريع:
-      1. قم بتثبيت Express.js.
-      2. حدد المسارات (Routes) الخاصة بك.
-      3. اربط التطبيق بقاعدة بيانات مثل MongoDB أو PostgreSQL.
+      To build a fast API:
+      1. Install Express.js.
+      2. Define your routes.
+      3. Connect the application to a database like MongoDB or PostgreSQL.
       
-      Node.js يتميز بنموذج الإدخال/الإخراج غير المحجوب (Non-blocking I/O) مما يجعله سريعاً جداً للتطبيقات التي تعتمد على البيانات الحقيقية.
+      Node.js features a non-blocking I/O model, making it very fast for applications that rely on real-time data.
     `,
     date: '2024-06-20',
     tags: ['Node.js', 'Backend', 'API'],
@@ -113,4 +105,4 @@ export const INITIAL_POSTS: BlogPost[] = [
   }
 ];
 
-export const APP_NAME = "المبرمج المحترف";
+export const APP_NAME = "The Professional Programmer";

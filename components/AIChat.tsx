@@ -7,7 +7,7 @@ export const AIChat: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [input, setInput] = useState('');
   const [messages, setMessages] = useState<ChatMessage[]>([
-    { id: 'init', role: 'model', text: 'أهلاً بك! أنا المساعد الذكي الخاص بهذا الموقع. كيف يمكنني مساعدتك اليوم بخصوص مهارات المبرمج أو محتوى الموقع؟' }
+    { id: 'init', role: 'model', text: 'Welcome! I am the smart assistant for this site. How can I help you today regarding the programmer\'s skills or the site\'s content?' }
   ]);
   const [isLoading, setIsLoading] = useState(false);
   const messagesEndRef = useRef<HTMLDivElement>(null);
@@ -50,7 +50,7 @@ export const AIChat: React.FC = () => {
       setMessages(prev => [...prev, {
         id: Date.now().toString(),
         role: 'model',
-        text: 'عذراً، حدث خطأ. حاول مرة أخرى لاحقاً.',
+        text: 'Sorry, an error occurred. Please try again later.',
         isError: true
       }]);
     } finally {
@@ -89,8 +89,8 @@ export const AIChat: React.FC = () => {
             <div className="flex items-center gap-2">
               <Bot size={20} />
               <div>
-                <h3 className="font-bold text-sm">المساعد الذكي</h3>
-                <p className="text-xs text-blue-100">مدعوم بواسطة Gemini AI</p>
+                <h3 className="font-bold text-sm">Smart Assistant</h3>
+                <p className="text-xs text-blue-100">Powered by Gemini AI</p>
               </div>
             </div>
             <button onClick={() => setIsOpen(false)} className="hover:bg-white/20 p-1 rounded transition-colors">
@@ -144,7 +144,7 @@ export const AIChat: React.FC = () => {
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 onKeyDown={handleKeyPress}
-                placeholder="اكتب رسالتك هنا..."
+                placeholder="Type your message here..."
                 className="w-full bg-dark border border-white/10 rounded-full pl-12 pr-4 py-3 text-sm text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none"
               />
               <button 
